@@ -27,7 +27,8 @@
     "test": "npm run build && node --test test/*.test.js",
     "test:live": "npm run build && node scripts/live.js",
     "verify:package": "npm run build && node scripts/verify-package.js",
-    "test:browser": "npm run build && node --test test/browser.js"
+    "test:browser": "npm run build && node --test test/browser.js",
+    "prepack": "npm run build"
   },
   "dependencies": {
     "@siebly/htx-api": "1.2.1",
